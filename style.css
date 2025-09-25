@@ -1,0 +1,108 @@
+/* style.css */
+
+/* === Estilo Geral (reset básico) === */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: linear-gradient(to bottom, #f4f1ec, #e6e6e6);
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    padding: 20px;
+    background: linear-gradient(90deg, #3a3a3a, #1f1f1f);
+    color: white;
+    border-bottom: 5px solid #ffcc00;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.3);
+}
+
+header h1 {
+    font-size: 2.5rem;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+    text-shadow: 0 0 8px #ffcc00;
+}
+
+nav a {
+    color: #ffcc00;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #fff;
+}
+
+/* === Títulos === */
+h2, h3 {
+    margin-top: 25px;
+    color: #2c3e50;
+    border-left: 6px solid #ffcc00;
+    padding-left: 10px;
+    background: rgba(255, 204, 0, 0.1);
+    border-radius: 6px;
+    transition: transform 0.3s;
+}
+
+h2:hover, h3:hover {
+    transform: translateX(5px);
+}
+
+/* === Parágrafos === */
+p {
+    margin: 15px 0;
+    text-align: justify;
+    font-size: 1rem;
+}
+
+/* === Imagens === */
+img {
+    display: block;
+    margin: 15px auto;
+    border: 4px solid #ddd;
+    border-radius: 12px;
+    transition: transform 0.4s, box-shadow 0.4s;
+}
+
+img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+}
+
+/* === Vídeo incorporado === */
+iframe {
+    display: block;
+    margin: 20px auto;
+    border: 5px solid #ffcc00;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+}
+
+/* === Footer === */
+footer {
+    margin-top: 40px;
+    padding: 15px;
+    text-align: center;
+    background: #1f1f1f;
+    color: white;
+    border-top: 5px solid #ffcc00;
+}
+
+/* === Tema Arcaico ao Moderno (sem animações piscantes) === */
+body {
+    background: linear-gradient(to bottom, #f4f1ec 0%, #d7ccc8 50%, #2c5364 100%);
+}
+
+h1 {
+    text-shadow: 0 0 8px #ffcc00, 0 0 12px #ffaa00;
+}
